@@ -1,4 +1,4 @@
-# 5h1Vm // Shivam
+# [5h1Vm // Shivam](https://5h1vm.github.io/?ref=github)
 
 Started out writing Telegram and Discord bots, mischievous scripts, automation, and trying new things. Over time, that turned into building real systems across security engineering, cloud infrastructure, and now AI.
 
@@ -27,4 +27,4 @@ offline_mode: "CTFs || soldering iron in hand || Abusing some unpaid AI Agent."
 
 ---
 
-[LinkedIn](https://linkedin.com/in/5h1vm) · [CrackBot](https://crackbot.in) · [GitLab](https://gitlab.com/5h1Vm) · [Email](mailto:contact5h1vm@gmail.com)
+[Portfolio](https://5h1vm.github.io/?ref=github) · [LinkedIn](https://linkedin.com/in/5h1vm) · [CrackBot](https://crackbot.in) · [GitLab](https://gitlab.com/5h1Vm) · [Email](mailto:contact5h1vm@gmail.com)
