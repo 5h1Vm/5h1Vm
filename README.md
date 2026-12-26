@@ -1,28 +1,54 @@
 # [5h1Vm // Shivam](https://5h1vm.github.io/?ref=github)
 
-Started out writing Telegram and Discord bots, mischievous scripts, automation, and trying new things. Over time, that turned into building real systems across security engineering, cloud infrastructure, and now AI.
-
-I like taking things apart, seeing what can go wrong, then making them go wrong hah. Also Automation yea yea....
+Security engineer who builds security automation, ships cloud hardening, and breaks things to understand how they fail. I started out writing Telegram and Discord bots, automation scripts, and poking at hardware. Over time that turned into production security systems, AppSec tooling, and AI agents.
 
 ```bash
 $ whoami
-builder · security engineer · habitual hobbyist · serial automator 
+builder · security engineer · habitual hobbyist · serial automator
 ```
 
-## ⚒️ On the workbench
+## What I build
 
-- **Browser & AI tools** — Building extensions that automate multi-tab workflows running using local models on my own machine, and seeing what happens when you give agents browser access. like comet browser but your own api key
-- **Security tooling** — Writing scanners to check code and packages before running them, messing with MCP servers, tryna keep myself safe form this ai spam.
-- **Infra & Backups** — Automated backups that stay locked down against ransomware, and scripts that handle log triage so I don't have to do it by hand.
-- **Hardware & CTFs** — Soldering custom badges, poking at microcontrollers, and cooking up CTF challenges when I get the time.
+- **Security automation & AI agents** - SusCheck audits repos, packages and MCP servers before anything executes. Night's Watch runs five agents that fix SonarQube findings and keep only scan-verified patches. Celestial is a local-first Chrome MV3 browser agent.
+- **Cloud, identity & backups** - HonestBackup keeps Microsoft 365, Cloudflare and Notion data in encrypted, SHA-256-verified archives with WORM retention. Hardening across Azure, Entra ID, Microsoft 365 and Cloudflare.
+- **Application & hardware security** - Android static analysis, forensic file carving with Chisel, MCP and prompt-injection testing, FIDO2 keys, IoT and SBC builds.
+- **CTFs & community** - Challenge author for memory forensics, disk forensics and reversing. Speaker at DEF CON Delhi 0x07 and BSides Dehradun 0x02.
 
-## 🪄 Quick Specs
+## Selected projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [SusCheck](https://github.com/5h1Vm/suscheck) | Pre-execution gate for repos, PyPI/npm packages and MCP servers; six scanners plus VirusTotal and AbuseIPDB into one risk score | Python, SAST, MCP |
+| [Night's Watch](https://github.com/5h1Vm/nights-watch) | Five-agent overnight crew that reads live SonarQube findings, patches with LLMs, and keeps only scan-confirmed fixes | TypeScript, Omega, NVIDIA NIM |
+| [HonestBackup](https://github.com/5h1Vm/honest-backup) | Encrypted, ransomware-resistant backup and retention for Microsoft 365, Notion and Cloudflare | Python, Azure, Docker |
+| [Celestial](https://gitlab.com/5h1Vm/celestial-extension) | Local-first Chrome MV3 agent for multi-tab browser automation | JavaScript, Chrome MV3, LLM APIs |
+| [Android Static Analysis](https://github.com/5h1Vm/android-static-analysis) | APK permission, component, data-flow and dependency checks | Python, Androguard, FlowDroid |
+| [Crackbot](https://crackbot.in) | Independent security research collective: disclosure, tooling and threat intel | Research |
+
+## Experience snapshot
+
+- **Security Systems & Automation Engineer**, Honest Cyber, Bengaluru (May 2026 - Aug 2026)
+- **Advanced CTF Developer**, Razzify, Remote (Feb 2026 - Mar 2026)
+- **SOC Analyst**, Network Techlab India, Mumbai (Jul 2025 - Dec 2025)
+- **Cyber Intern**, CID, Patna (May 2025 - Jun 2025)
+- **Digital Forensic Intern**, K Cyber, Jaipur (Nov 2024 - Jan 2025)
+- **Summer Intern, DFIR**, IIMT, Greater Noida (Jun 2024 - Aug 2024)
+- **B.Tech - M.Tech (Integrated), CSE (Cyber Security)**, NFSU Delhi (2022 - 2027), CGPA 8.26
+
+## Certifications
+
+- AWS Certified Cloud Practitioner, via GeeksforGeeks course · 2025
+- OPSWAT Cybersecurity Fundamentals Associate (OCFA) · Dec 2026
+- Certified Cybersecurity Educator Professional (CCEP), Red Team Leaders · Mar 2026
+- EC-Council C|EH v13 AI · in progress
+
+## Quick specs
 
 ```yaml
-core_stack: [Python, Bash, Node, C--, Linux, Docker]
-focus_areas: [Security Automation, Agentic Systems, AppSec, Hardware/IoT]
+core_stack: [Python, Bash, PowerShell, C, C++, JavaScript, TypeScript, SQL, Linux, Docker]
+focus_areas: [Security Automation, Agentic AI, AppSec, Cloud Security, DFIR, Hardware/IoT]
 motto: "automation is the key"
-offline_mode: "CTFs || soldering iron in hand || Abusing some unpaid AI Agent."
+offline_mode: "CTFs || soldering iron in hand || abusing an unpaid AI agent"
 ```
 
 ---
